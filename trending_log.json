@@ -1594,5 +1594,47 @@
 "t": "cuaca hari ini",
 "v": "200+"
 }
+],
+"2026-12-24": [
+{
+"t": "suami",
+"v": "100+"
+},
+{
+"t": "cuaca hari ini",
+"v": "100+"
+},
+{
+"t": "puasa 2027",
+"v": "100+"
+},
+{
+"t": "anwar ibrahim",
+"v": "1000+"
+},
+{
+"t": "galatasaray vs muş 1984 muşspor",
+"v": "500+"
+},
+{
+"t": "tom holland",
+"v": "200+"
+},
+{
+"t": "ivan toney",
+"v": "200+"
+},
+{
+"t": "china mers cases",
+"v": "200+"
+},
+{
+"t": "cliff booth",
+"v": "200+"
+},
+{
+"t": "al-ahli vs al-nassr",
+"v": "20000+"
+}
 ]
 }
