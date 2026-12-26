@@ -1678,5 +1678,47 @@
 "t": "clock",
 "v": "100+"
 }
+],
+"2026-12-26": [
+{
+"t": "cuaca hari ini",
+"v": "100+"
+},
+{
+"t": "kematian",
+"v": "200+"
+},
+{
+"t": "clarence munyai",
+"v": "100+"
+},
+{
+"t": "anwar ibrahim",
+"v": "5000+"
+},
+{
+"t": "airline",
+"v": "500+"
+},
+{
+"t": "australia vs new zealand",
+"v": "1000+"
+},
+{
+"t": "suami",
+"v": "200+"
+},
+{
+"t": "sia delhi flight return",
+"v": "1000+"
+},
+{
+"t": "asyraf wajdi dusuki",
+"v": "200+"
+},
+{
+"t": "lakers vs 76ers",
+"v": "500+"
+}
 ]
 }
