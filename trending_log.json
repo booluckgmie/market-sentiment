@@ -1846,5 +1846,47 @@
 "t": "everton vs man city standings",
 "v": "20000+"
 }
+],
+"2026-12-31": [
+{
+"t": "klasemen ipswich vs chelsea",
+"v": "100+"
+},
+{
+"t": "anthropic",
+"v": "100+"
+},
+{
+"t": "2027",
+"v": "500+"
+},
+{
+"t": "florian wirtz",
+"v": "200+"
+},
+{
+"t": "umno",
+"v": "500+"
+},
+{
+"t": "aduan",
+"v": "200+"
+},
+{
+"t": "klasemen aston villa vs liverpool",
+"v": "500+"
+},
+{
+"t": "klasemen fulham vs arsenal",
+"v": "500+"
+},
+{
+"t": "aston villa vs liverpool f.c. standings",
+"v": "20000+"
+},
+{
+"t": "ipswich town vs chelsea f.c. standings",
+"v": "10000+"
+}
 ]
 }
